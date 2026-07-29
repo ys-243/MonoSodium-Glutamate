@@ -744,7 +744,6 @@ class _CommunityDetailScreenState extends State<CommunityDetailScreen>
             onPressed: () async {
               Navigator.pop(context); // Close the dialog first
               try {
-                // Call the exact same method your Admin dashboard uses!
                 await _postService.deletePost(post.id);
                 _loadPosts(); // Refresh the feed
                 if (!mounted) return;
@@ -859,8 +858,6 @@ class _CommunityDetailScreenState extends State<CommunityDetailScreen>
 
   Future<void> _handleDeleteReportedPost(String postId, String reportId) async {
     try {
-      // Because of ON DELETE CASCADE in the database, deleting the post 
-      // will also automatically delete the report linked to it!
       await _postService.deletePost(postId);
       _loadReports(); // Refresh the reports list
       _loadPosts(); // Refresh the main discussions tab
