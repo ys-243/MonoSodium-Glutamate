@@ -28,7 +28,6 @@ class AuthService extends StatelessWidget {
 
         // If there is a session, check if their profile exists in the database
         return FutureBuilder(
-          // .maybeSingle() returns null instead of an error if the row doesn't exist
           future: Supabase.instance.client
               .from('profiles')
               .select()
