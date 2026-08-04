@@ -1,8 +1,8 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:table_calendar/table_calendar.dart';
-import '../models/events.dart';
-import '../services/event_service.dart';
+import 'package:plannus/models/events.dart';
+import 'package:plannus/services/event_service.dart';
 
 class EventsScreen extends StatefulWidget {
   final String? communityId;

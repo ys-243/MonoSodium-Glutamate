@@ -98,8 +98,7 @@ class _ChatScreenState extends State<ChatScreen> {
         title: InkWell(
           borderRadius: BorderRadius.circular(8),
           onTap: () {
-            // TODO: Route to your friend's profile screen here!
-            // Example:
+            // TODO: we can route to friend's profile screen as feature.
             // Navigator.push(
             //   context, 
             //   MaterialPageRoute(
@@ -144,7 +143,6 @@ class _ChatScreenState extends State<ChatScreen> {
                       ),
                       Row(
                         children: [
-                          // Optional: A tiny dot next to the text for extra visual flair
                           if (_isFriendOnline) ...[
                             Container(
                               width: 8,
@@ -181,7 +179,7 @@ class _ChatScreenState extends State<ChatScreen> {
             icon: const Icon(Icons.person_outline),
             tooltip: 'View Profile',
             onPressed: () {
-              // Same routing logic as the InkWell onTap above
+              // TODO: Implement routing logic to navigate to the friend's profile screen. Same as above.
             },
           ),
           const SizedBox(width: 8),

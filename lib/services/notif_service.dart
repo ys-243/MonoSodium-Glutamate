@@ -54,17 +54,6 @@ class NotificationService {
 
     debugPrint('Notification opened for event: $eventId');
 
-    /*
-    You can later use eventId to open the selected event.
-
-    For example:
-
-    navigatorKey.currentState?.push(
-      MaterialPageRoute(
-        builder: (_) => EventDetailsScreen(eventId: eventId),
-      ),
-    );
-    */
   }
 
   Future<bool> requestPermissions() async {
@@ -122,7 +111,7 @@ class NotificationService {
   }) async {
     final int notificationId = notificationIdForEvent(eventId);
 
-    // Supabase usually returns timestamps in UTC.
+    // Supabase returns timestamps in UTC.
     final tz.TZDateTime singaporeEventTime = tz.TZDateTime.from(
       eventStartTime.toUtc(),
       tz.local,

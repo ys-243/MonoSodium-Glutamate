@@ -113,9 +113,9 @@ class _RegisterScreenState extends State<RegisterScreen> {
 												if (value == null || value.isEmpty) {
 													return 'Password cannot be empty';
 												}
-                        // Enforce a minimum password length for better security.
+                        // Enforce a minimum password length for better security. Can include special characters in the future for better security.
 												if (value.length < 6) {
-													return 'Password should be at least 6 characters';
+													return 'Password should be at least 6 characters long';
 												}
 												return null;
 											},

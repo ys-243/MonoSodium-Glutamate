@@ -20,7 +20,7 @@ class MainScreen extends StatefulWidget {
 }
 
 class _MainScreenState extends State<MainScreen> {
-  // Add variable to track where we came from.
+  // Add variable to track where we came from. For dynaamic transition.
   int _currentIndex = 0;
   int _previousIndex = 0; 
 

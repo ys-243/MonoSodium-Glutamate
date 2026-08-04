@@ -9,9 +9,12 @@ import 'package:plannus/services/notif_service.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
+  // --- Load Theme ---
   final ThemeController themeController = ThemeController();
   await themeController.loadTheme();
 
+
+  // --- Load Environment Variables and Supabase Configuration ---
   await dotenv.load(fileName: '.env');
   
   final supabaseUrl = dotenv.env['SUPABASE_URL'];
@@ -30,8 +33,10 @@ Future<void> main() async {
     publishableKey: supabaseKey,
   );
   
+  // --- Initialize Notification Service ---
   await NotificationService.instance.initialize();
 
+  // Start app
   runApp(
     ProviderScope(
       child: PlanNUSApp(
