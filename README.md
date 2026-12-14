@@ -117,3 +117,8 @@ The backend models users, schedules, communities, moderation workflows, events, 
 * Current release: v0.1
 
 Latest release version can be found in ["Release"](https://github.com/ys-243/MonoSodium-Glutamate/releases) tab of GitHub repository. Download the latest release `.apk` onto an Android device and install it.
+
+## Contributors
+Built by Team MonoSodium Glutamate for NUS Orbital (CP2106 — Gemini):
+* Sean Chin
+* Yong See
